@@ -1,4 +1,4 @@
-# Exayard for ChatGPT and Claude
+# Exayard
 
 Exayard turns construction drawings into quantities, prices and bids, right in the chat. Add a plan set and
 Exayard measures and counts everything drawn on the sheets, for every trade alike. Price the quantities, build a
@@ -8,30 +8,16 @@ bid, compare two revisions of a plan set, or see which of your suppliers has the
 
 - `skills/`: short guides the assistant follows for each job: set up Exayard, take off a plan set, price a
   takeoff, build a bid, compare two revisions, and check a price.
-- One connection to Exayard's server at `https://api.exayard.com/mcp/apps` (`mcp.json` for ChatGPT and other
-  hosts that read Agent Plugins, `.mcp.json` for Claude).
-- Two manifests: `plugin.json` (Agent Plugins 1.0, with ChatGPT's listing details under
-  `extensions["com.openai"]`) and `.claude-plugin/plugin.json` (Claude).
-- `.claude-plugin/marketplace.json`: makes this repository a plugin marketplace, so Claude Code, Cowork and Codex
-  can install the plugin from it.
-- `assets/`: the Exayard logo and icon.
+- One connection to Exayard's server at `https://api.exayard.com/mcp/apps`.
 
 The plugin holds no code. It runs nothing on your computer and sends nothing anywhere except through the one
 Exayard connection above, which you sign in to with your Exayard account. What Exayard does with your data is
 described in the [privacy policy](https://exayard.com/privacy).
 
-## Install from this repository
-
-This repository is also a plugin marketplace named `exayard/exayard-plugin`. Add it as a marketplace in Claude Code,
-Claude Cowork or Codex, then choose Exayard from it. Each app's own guide shows how:
-
-- [Plugins in Claude](https://code.claude.com/docs/en/plugins/install)
-- [Plugins in Codex](https://learn.chatgpt.com/docs/plugins)
-
 ## Getting started
 
-Install the plugin, connect your Exayard account when asked, and say "set up Exayard". Then add a plan set to
-start. Steps that use AI, such as a takeoff, show a proposal first and start only when you press Approve.
+Connect your Exayard account when asked, and say "set up Exayard". Then add a plan set to start.
+Steps that use AI, such as a takeoff, show a proposal first and start only when you press Approve.
 
 ## Links
 

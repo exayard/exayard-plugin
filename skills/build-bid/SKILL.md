@@ -16,7 +16,7 @@ description: Turn a priced Exayard takeoff into a bid the customer can edit, exp
    yourself.
 4. **Open it.** When the bid is ready, the customer presses **Open** to write, change options, share or export in
    the bid editor. To read an existing bid, use `list_documents` and `get_document`.
-5. **Export.** For a PDF or Word file, call `export_document` and give the customer the download link.
+5. **Export.** For a PDF or Word file, call `export_document` and give the customer the link to the file.
 6. **Share.** Sharing a bid with a client is done in the bid editor, which asks the customer to confirm. Never
    share it any other way.
 

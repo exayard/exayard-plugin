@@ -1,7 +1,7 @@
 {
   "name": "exayard",
   "displayName": "Exayard",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Take off construction plan sets for every trade, price the quantities, build bids, compare drawing revisions and compare your suppliers' prices with Exayard.",
   "author": {
     "name": "Exayard",
@@ -12,7 +12,7 @@
   "repository": "https://github.com/exayard/exayard-plugin",
   "license": "MIT",
   "keywords": ["construction", "takeoff", "estimating", "bids", "plans", "quantities", "pricing"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://exayard.com/help",
   "supportUrl": "https://exayard.com/help",
   "privacyPolicyUrl": "https://exayard.com/privacy",
