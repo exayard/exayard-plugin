@@ -1,7 +1,7 @@
 {
   "name": "exayard",
   "displayName": "Exayard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Take off construction plan sets for every trade, price the quantities, build bids, compare drawing revisions and compare your suppliers' prices with Exayard.",
   "author": {
     "name": "Exayard",

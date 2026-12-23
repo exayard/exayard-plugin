@@ -22,10 +22,11 @@ described in the [privacy policy](https://exayard.com/privacy).
 
 ## Install from this repository
 
-- Claude Code: `claude plugin marketplace add exayard/exayard-plugin && claude plugin install exayard@exayard`
-- Codex: `codex plugin marketplace add exayard/exayard-plugin && codex plugin add exayard@exayard`
+This repository is also a plugin marketplace named `exayard/exayard-plugin`. Add it as a marketplace in Claude Code,
+Claude Cowork or Codex, then choose Exayard from it. Each app's own guide shows how:
 
-In Claude Cowork, add `exayard/exayard-plugin` as a marketplace, then install Exayard from it.
+- [Plugins in Claude](https://code.claude.com/docs/en/plugins/install)
+- [Plugins in Codex](https://learn.chatgpt.com/docs/plugins)
 
 ## Getting started
 

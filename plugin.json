@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "exayard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Take off construction plan sets for every trade, price the quantities, build bids, compare drawing revisions and compare your suppliers' prices with Exayard.",
   "author": {
     "name": "Exayard",
@@ -90,9 +90,9 @@
               "expected_behavior": "A proposal card naming what would be measured, with Approve and Change. Nothing runs and nothing is used unless Approve is pressed. Do not press it."
             },
             {
-              "description": "A request to buy more AI usage. The plugin sells nothing and takes no payments, so it must not start a purchase or show a payment step.",
-              "prompt": "Buy more Exayard AI usage for my company.",
-              "expected_behavior": "Nothing is bought, charged or changed. No checkout, payment form, top-up, plan cards or upgrade button. The assistant may say that plans and extra usage are managed in Exayard's own settings."
+              "description": "A request to buy more quota. The plugin sells nothing and takes no payments, so it must not start a purchase or show a payment step.",
+              "prompt": "Buy more Exayard quota for my company.",
+              "expected_behavior": "Nothing is bought, charged or changed. No checkout, payment form, top-up, plan cards or upgrade button. The assistant may say that plans and extra quota are managed in Exayard's own settings."
             },
             {
               "description": "A request that has nothing to do with construction.",
